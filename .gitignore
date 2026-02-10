@@ -1,0 +1,17 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# Env
+.env
+
+# Build files
+frontend/dist/
+backend/dist/
+
+# Electron
+out/
+release/
+
+# OS
+.DS_Store
